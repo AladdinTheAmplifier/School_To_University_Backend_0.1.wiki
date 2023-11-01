@@ -1,1 +1,1 @@
-### Welcome to the School_To_University wiki!
+Welcome to the School_To_University wiki!
