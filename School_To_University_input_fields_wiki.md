@@ -1,5 +1,6 @@
 Add required fields.
 ### Enquiry details
+
 Student Name
 Age
 Class to be admitted
