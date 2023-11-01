@@ -6,11 +6,9 @@ Student Name
 Student Age
 Student Parents Name
 
-
-
 ### student/ulr/
 
-# Add ulr
+**Add ulr**
 
 localhost/student/add
 
