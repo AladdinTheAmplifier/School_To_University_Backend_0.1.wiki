@@ -6,9 +6,7 @@ Add required fields.
 - Class to be admitted
 - Parent Name
 - Phone number / Whatsapp number
-
-(In case of admission for 2nd std and above)
-- Previous school
+- Previous school (In case of admission for 2nd std and above)
 - Joining Status
 - Status
 - Created By
