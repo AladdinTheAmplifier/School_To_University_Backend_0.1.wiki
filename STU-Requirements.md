@@ -93,6 +93,10 @@ Feature List
    * APIs to be created - Add, Update, List, Get by ID, Fetch by various filters.
    * **TC Template:** Allow the principal to be able to edit the TC Template.
    * Generate TC. For second-time requests(prints), ensure that 'Duplicate Copy' is shown on the top. 
+3. **Study Certificate(TC)**: This feature allows the teacher/principal to generate a Study Certificate for the student. 
+   * APIs to be created - Add, Update, List, Get by ID, Fetch by various filters.
+   * **Study Certificate Template:** Allow the principal to be able to edit the SC Template.
+   * Generate SC. For second-time requests(prints), ensure that 'Duplicate Copy' is shown on the top. 
 
 `(More will be added in the future)`
 
