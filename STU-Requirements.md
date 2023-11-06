@@ -65,9 +65,34 @@ Feature List
    * Yearly attendance reports.
 2. **Promote Student**: This feature allows the teacher/principal to promote a student from one class to another. 
    * APIs to be created - Add, Update, List, Get by ID, Fetch by various filters.
-   * Auto Promotion criteria: All subjects cleared, having more than 45% and 75% attendance.
-   * Manual Promotion: Done by either the class teacher after approval from the principal or directly by the principal.
+   * **Auto Promotion criteria:** All subjects cleared, having more than 45% and 75% attendance.
+   * **Manual Promotion:** Done by either the class teacher after approval from the principal or directly by the principal.
    * Reports on the number of students that were auto-promoted and manually promoted. 
+
+`(More will be added in the future)`
+
+***
+
+## Module 5: Library
+This module will contain all the features of **School Library**. 
+
+
+`(More will be added in the future)`
+
+***
+
+## Module 6: Certificates
+This module will contain all the features of **School Certificates**. 
+
+Feature List
+1. **Markscard**: This feature allows the Class teacher to generate student markscard. 
+   * APIs to be created - Add, Update, List, Get by ID, Fetch by various filters.
+   * Should have the option to add feedback from each teacher for the different examinations.
+   * Show the data graphically as well to give an idea of the student's growth during the year.
+2. **Transfer Certificate(TC)**: This feature allows the teacher/principal to generate TC for the student. 
+   * APIs to be created - Add, Update, List, Get by ID, Fetch by various filters.
+   * **TC Template:** Allow the principal to be able to edit the TC Template.
+   * Generate TC. For second-time requests(prints), ensure that 'Duplicate Copy' is shown on the top. 
 
 `(More will be added in the future)`
 
