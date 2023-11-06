@@ -9,3 +9,7 @@ Feature List
    * APIs to be created - Add, Update, List, Get by id, Fetch by various filters.
 2. **Inquiry History**: Mainly needed in the case of admission inquiries. This is used to keep track of the inquiry from the time it is made till admission happens. If admission doesn't happen, the school will get an idea as to where the flow broke down.
    * APIs to be created - Add, Update, List, Get by id, Fetch by various filters.
+3. **Call Log**: This feature allows the school to track various calls made. It can be regarding admissions, vacancies, etc.
+   * APIs to be created - Add, Update, List, Get by id, Fetch by various filters.
+4. **Visitors Log**: This feature allows the school to track visitors who have come to the school. It can be regarding admissions, vacancies, etc.
+   * APIs to be created - Add, Update, List, Get by id, Fetch by various filters.
