@@ -19,9 +19,9 @@
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
+```
 Expected output for adding Inquiry Student Details
-
+```
 {
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
@@ -54,9 +54,9 @@ Expected output for adding Inquiry Student Details
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
+```
 Expected output for Updating Inquiry Student Details
-
+```
 {
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
@@ -82,9 +82,9 @@ Expected output for Updating Inquiry Student Details
     "phoneNumber": "7411820114"
   }
 }
-
+```
 Expected output for search Inquiry Student Details based on given parameter.
-
+```
 {
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
@@ -110,9 +110,9 @@ Expected output for search Inquiry Student Details based on given parameter.
     "inquiryStudentDetailsId": "0001"
   }
 }
-
+```
 Expected output for search Inquiry Student Details based on given parameter.
-
+```
 200 Successful 
 ```
 ***
@@ -251,16 +251,16 @@ Expected output for Inquiry Student Details based on Pending Follow-up
 }
 ```
 ***
-### Tor get Inquiry Student Detail based on ID.
+### To get Inquiry Student Detail based on ID.
 ```
 {
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0003"
   }
 }
-
+```
 Expected output for search Inquiry Student Details based on given parameter.
-
+```
 {
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
