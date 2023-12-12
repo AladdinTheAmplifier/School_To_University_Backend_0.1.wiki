@@ -111,7 +111,7 @@ Expected output for search Inquiry Student Details based on given parameter.
   }
 }
 ```
-Expected output for search Inquiry Student Details based on given parameter.
+Expected output for Delete Inquiry Student Details based on given parameter / ID.
 ```
 200 Successful 
 ```
@@ -167,7 +167,7 @@ Expected output for search Inquiry Student Details based on given parameter.
 ```
 ***
 ### -> Inquiry Logs (Dashboard)
-### Tor get list of Inquiry Student Details based on start date, end date and classToBeAdmitted.
+### To get list of Inquiry Student Details based on start date, end date and class To Be Admitted.
 ```
 # API : 
 ```
@@ -262,7 +262,7 @@ Expected output for Inquiry Student Details based on Pending Follow-up
 Expected output for search Inquiry Student Details based on given parameter.
 ```
 {
-  "inquiryStudentDetails": {
+  "inquiryStudentDetails": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
     "inquiryStudentDetailsId": "0001",
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "7",
