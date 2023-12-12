@@ -1,6 +1,6 @@
 ## Adding Inquiry Student Details 
 
-# Mock Request for adding Inquiry Student Details 
+`` Mock Request for adding Inquiry Student Details 
 
 # Api : 
 
