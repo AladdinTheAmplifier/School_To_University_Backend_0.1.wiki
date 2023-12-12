@@ -10,7 +10,8 @@ Api :
 {
   "inquiryStudentDetails": {
     "studentName": "Ibrahim",``
-    "studentAge": "25",
+    "studentAge": "6",
+    "classToBeAdmitted" : "2nd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -25,7 +26,8 @@ Expected output for adding Inquiry Student Details
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
     "studentName": "Ibrahim",
-    "studentAge": "25",
+    "studentAge": "7",
+    "classToBeAdmitted" : "2nd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -43,7 +45,8 @@ Api :
 {
   "inquiryStudentDetails": {
     "studentName": "Md Ibrahim Razvi",
-    "studentAge": "25",
+    "studentAge": "7",
+    "classToBeAdmitted" : "3rd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -58,7 +61,8 @@ Expected output for Updating Inquiry Student Details
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
     "studentName": "Md Ibrahim Razvi",
-    "studentAge": "25",
+    "studentAge": "7",
+    "classToBeAdmitted" : "3rd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -85,7 +89,8 @@ Expected output for search Inquiry Student Details based on given parameter.
   "inquiryStudentDetails": {
     "inquiryStudentDetailsId": "0001",
     "studentName": "Md Ibrahim Razvi",
-    "studentAge": "25",
+    "studentAge": "7",
+    "classToBeAdmitted" : "3rd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -113,6 +118,7 @@ Expected output for search Inquiry Student Details based on given parameter.
     "inquiryStudentDetailsId": "0001",
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "25",
+    "classToBeAdmitted" : "2nd",
     "parentName": "Md Sadiq Razvi",
     "previousSchool": "The Oxford",
     "phoneNumber": "7411820114",
@@ -133,7 +139,8 @@ Expected output for search Inquiry Student Details based on given parameter.
       "inquiryStudentDetails": {
         "inquiryStudentDetailsId": "0001",
         "studentName": "Ibrahim",
-        "studentAge": "25",
+        "studentAge": "6",
+        "classToBeAdmitted" : "2nd",
         "parentName": "Ibrahim",
         "previousSchool": "Ibrahim",
         "phoneNumber": "Ibrahim",
@@ -145,7 +152,8 @@ Expected output for search Inquiry Student Details based on given parameter.
       "inquiryStudentDetails": {
         "inquiryStudentDetailsId": "0002",
         "studentName": "Kiran",
-        "studentAge": "26",
+        "studentAge": "4",
+        "classToBeAdmitted" : "1st",
         "parentName": "Kavitah Ma'am",
         "previousSchool": "ABS",
         "phoneNumber": "7554488555",
@@ -155,9 +163,10 @@ Expected output for search Inquiry Student Details based on given parameter.
     },
     {
       "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0001",
+        "inquiryStudentDetailsId": "0003",
         "studentName": "Rahul",
-        "studentAge": "26",
+        "studentAge": "8",
+        "classToBeAdmitted" : "4th",
         "parentName": "Ramesh",
         "previousSchool": "Sri vidyanicaten",
         "phoneNumber": "8754962475",
