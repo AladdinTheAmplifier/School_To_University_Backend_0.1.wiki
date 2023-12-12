@@ -1,9 +1,12 @@
 ## Adding Inquiry Student Details 
 
-`` Mock Request for adding Inquiry Student Details 
+### Mock Request for adding Inquiry Student Details 
 
-# Api : 
+```
+Api : 
+```
 
+```
 {
   "inquiryStudentDetails": {
     "studentName": "Ibrahim",``
@@ -16,7 +19,7 @@
   }
 }
 
-# Expected output for adding Inquiry Student Details
+Expected output for adding Inquiry Student Details
 
 {
   "inquiryStudentDetails": {
@@ -30,11 +33,13 @@
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
-# Mock Request for Updating Inquiry Student Details (Based on query parameter)
-
-# Api : 
-
+```
+***
+### Mock Request for Updating Inquiry Student Details (Based on query parameter)
+```
+Api : 
+```
+```
 {
   "inquiryStudentDetails": {
     "studentName": "Md Ibrahim Razvi",
@@ -47,7 +52,7 @@
   }
 }
 
-# Expected output for Updating Inquiry Student Details
+Expected output for Updating Inquiry Student Details
 
 {
   "inquiryStudentDetails": {
@@ -61,18 +66,20 @@
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
-# Mock Request for search Inquiry Student Details based on given parameter.
-
+```
+***
+### Mock Request for search Inquiry Student Details based on given parameter.
+```
 # Api : 
-
+```
+```
 {
   "inquiryStudentDetails": {
     "phoneNumber": "7411820114"
   }
 }
 
-# Expected output for search Inquiry Student Details based on given parameter.
+Expected output for search Inquiry Student Details based on given parameter.
 
 {
   "inquiryStudentDetails": {
@@ -86,18 +93,20 @@
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
-# Mock Request for Delete Inquiry Student Details based on given parameter.
-
+```
+***
+### Mock Request for Delete Inquiry Student Details based on given parameter.
+```
 # Api : 
-
+```
+```
 {
   "inquiryStudentDetails": {
     "phoneNumber": "7411820114"
   }
 }
 
-# Expected output for search Inquiry Student Details based on given parameter.
+Expected output for search Inquiry Student Details based on given parameter.
 
 {
   "inquiryStudentDetails": {
@@ -111,11 +120,13 @@
     "emailAddress": "ibrahim@gmail.com"
   }
 }
-
-# Expected output for get list of Inquiry Student Details.
-
+```
+***
+### Expected output for get list of Inquiry Student Details.
+```
 # Api : 
-
+```
+```
 {
   "listOfinquiryStudentDetails": [
     {
@@ -156,3 +167,5 @@
     }
   ]
 }
+```
+***
