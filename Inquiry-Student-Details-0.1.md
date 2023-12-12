@@ -166,6 +166,7 @@ Expected output for search Inquiry Student Details based on given parameter.
 }
 ```
 ***
+### -> Inquiry Logs (Dashboard)
 ### Tor get list of Inquiry Student Details based on start date, end date and classToBeAdmitted.
 ```
 # Api : 
