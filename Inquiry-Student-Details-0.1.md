@@ -178,39 +178,30 @@ Expected output for search Inquiry Student Details based on given parameter.
       "inquiryStudentDetails": {
         "inquiryStudentDetailsId": "0001",
         "studentName": "Ibrahim",
-        "studentAge": "6",
+        "parentName": "Sadiq",
         "classToBeAdmitted" : "2nd",
-        "parentName": "Ibrahim",
-        "previousSchool": "Ibrahim",
         "phoneNumber": "Ibrahim",
-        "whatsappNumber": "Ibrahim",
-        "emailAddress": "Ibrahim"
+        "Status": "Pending Follow-up"
       }
     },
     {
       "inquiryStudentDetails": {
         "inquiryStudentDetailsId": "0002",
         "studentName": "Kiran",
-        "studentAge": "4",
-        "classToBeAdmitted" : "1st",
         "parentName": "Kavitah Ma'am",
-        "previousSchool": "ABS",
+        "classToBeAdmitted" : "1st",
         "phoneNumber": "7554488555",
-        "whatsappNumber": "7554488555",
-        "emailAddress": "kiran@gmail.com"
+        "Status": "Admission Taken / Completed"
       }
     },
     {
       "inquiryStudentDetails": {
         "inquiryStudentDetailsId": "0003",
         "studentName": "Rahul",
-        "studentAge": "8",
-        "classToBeAdmitted" : "4th",
         "parentName": "Ramesh",
-        "previousSchool": "Sri vidyanicaten",
+        "classToBeAdmitted" : "4th",
         "phoneNumber": "8754962475",
-        "whatsappNumber": "8754962475",
-        "emailAddress": "rahul@gmail.com"
+        "Status": "In progress"
       }
     }
   ]
