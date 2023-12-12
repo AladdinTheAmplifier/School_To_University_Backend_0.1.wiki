@@ -3,7 +3,7 @@
 ### Mock Request for adding Inquiry Student Details 
 
 ```
-Api : 
+# API : 
 ```
 
 ```
@@ -39,7 +39,7 @@ Expected output for adding Inquiry Student Details
 ***
 ### Mock Request for Updating Inquiry Student Details (Based on query parameter)
 ```
-Api : 
+# API : 
 ```
 ```
 {
@@ -74,7 +74,7 @@ Expected output for Updating Inquiry Student Details
 ***
 ### Mock Request for search Inquiry Student Details based on given parameter.
 ```
-# Api : 
+# API :  
 ```
 ```
 {
@@ -100,14 +100,14 @@ Expected output for search Inquiry Student Details based on given parameter.
 }
 ```
 ***
-### Mock Request for Delete Inquiry Student Details based on given parameter.
+### Mock Request for Delete Inquiry Student Details based on given parameter / ID.
 ```
-# Api : 
+# API : 
 ```
 ```
 {
   "inquiryStudentDetails": {
-    "phoneNumber": "7411820114"
+    "inquiryStudentDetailsId": "0001"
   }
 }
 
@@ -118,7 +118,7 @@ Expected output for search Inquiry Student Details based on given parameter.
 ***
 ### Expected output for get list of Inquiry Student Details.
 ```
-# Api : 
+# API : 
 ```
 ```
 {
@@ -169,7 +169,7 @@ Expected output for search Inquiry Student Details based on given parameter.
 ### -> Inquiry Logs (Dashboard)
 ### Tor get list of Inquiry Student Details based on start date, end date and classToBeAdmitted.
 ```
-# Api : 
+# API : 
 ```
 ```
 {
@@ -207,3 +207,70 @@ Expected output for search Inquiry Student Details based on given parameter.
   ]
 }
 ```
+***
+### Follow Up History
+### Tor get list of Inquiry Student Details based on Pending Follow-up
+```
+# API : 
+```
+Expected output for Inquiry Student Details based on Pending Follow-up
+```
+{
+  "listOfinquiryStudentDetails": [
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0001",
+        "studentName": "Ibrahim",
+        "parentName": "Sadiq",
+        "classToBeAdmitted" : "2nd",
+        "phoneNumber": "Ibrahim",
+        "Status": "Pending Follow-up"
+      }
+    },
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0002",
+        "studentName": "Kiran",
+        "parentName": "Kavitah Ma'am",
+        "classToBeAdmitted" : "1st",
+        "phoneNumber": "7554488555",
+        "Status": "Pending Follow-up"
+      }
+    },
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0003",
+        "studentName": "Rahul",
+        "parentName": "Ramesh",
+        "classToBeAdmitted" : "4th",
+        "phoneNumber": "8754962475",
+        "Status": "Pending Follow-up"
+      }
+    }
+  ]
+}
+```
+***
+### Tor get Inquiry Student Detail based on ID.
+```
+{
+  "inquiryStudentDetails": {
+    "inquiryStudentDetailsId": "0003"
+  }
+}
+
+Expected output for search Inquiry Student Details based on given parameter.
+
+{
+  "inquiryStudentDetails": {
+    "inquiryStudentDetailsId": "0001",
+    "studentName": "Md Ibrahim Razvi",
+    "studentAge": "7",
+    "classToBeAdmitted" : "3rd",
+    "parentName": "Md Sadiq Razvi",
+    "previousSchool": "The Oxford",
+    "phoneNumber": "7411820114",
+    "whatsappNumber": "7411820114",
+    "emailAddress": "ibrahim@gmail.com"
+  }
+}
