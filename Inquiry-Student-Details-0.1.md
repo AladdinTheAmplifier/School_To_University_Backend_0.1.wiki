@@ -113,19 +113,7 @@ Expected output for search Inquiry Student Details based on given parameter.
 
 Expected output for search Inquiry Student Details based on given parameter.
 
-{
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0001",
-    "studentName": "Md Ibrahim Razvi",
-    "studentAge": "25",
-    "classToBeAdmitted" : "2nd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
-  }
-}
+200 Successful 
 ```
 ***
 ### Expected output for get list of Inquiry Student Details.
@@ -178,3 +166,52 @@ Expected output for search Inquiry Student Details based on given parameter.
 }
 ```
 ***
+### Tor get list of Inquiry Student Details based on start date, end date and classToBeAdmitted.
+```
+# Api : 
+```
+```
+{
+  "listOfinquiryStudentDetails": [
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0001",
+        "studentName": "Ibrahim",
+        "studentAge": "6",
+        "classToBeAdmitted" : "2nd",
+        "parentName": "Ibrahim",
+        "previousSchool": "Ibrahim",
+        "phoneNumber": "Ibrahim",
+        "whatsappNumber": "Ibrahim",
+        "emailAddress": "Ibrahim"
+      }
+    },
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0002",
+        "studentName": "Kiran",
+        "studentAge": "4",
+        "classToBeAdmitted" : "1st",
+        "parentName": "Kavitah Ma'am",
+        "previousSchool": "ABS",
+        "phoneNumber": "7554488555",
+        "whatsappNumber": "7554488555",
+        "emailAddress": "kiran@gmail.com"
+      }
+    },
+    {
+      "inquiryStudentDetails": {
+        "inquiryStudentDetailsId": "0003",
+        "studentName": "Rahul",
+        "studentAge": "8",
+        "classToBeAdmitted" : "4th",
+        "parentName": "Ramesh",
+        "previousSchool": "Sri vidyanicaten",
+        "phoneNumber": "8754962475",
+        "whatsappNumber": "8754962475",
+        "emailAddress": "rahul@gmail.com"
+      }
+    }
+  ]
+}
+```
