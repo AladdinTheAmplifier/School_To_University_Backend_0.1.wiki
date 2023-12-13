@@ -1,23 +1,31 @@
 ## Adding Inquiry Student Details 
 
 ### Mock Request for adding Inquiry Student Details 
-
 ```
 # API : 
 ```
-
 ```
 {
   "inquiryStudent": {
-    "inquiryStudentName": "Ibrahim",``
+    "inquiryStudentName": "Ibrahim",
     "inquiryStudentAge": "6",
-    "inquiryClassToBeAdmitted" : "2nd",
+    "inquiryClassToBeAdmitted": "2nd",
     "inquiryParentName": "Md Sadiq Razvi",
     "inquiryPreviousSchool": "The Oxford",
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate" : "0512/2023"
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
   }
 }
 ```
@@ -27,34 +35,54 @@
   "inquiryStudent": {
     "inquiryStudentId": "0001",
     "inquiryStudentName": "Ibrahim",
-    "inquiryStudentAge": "7",
-    "inquiryClassToBeAdmitted" : "2nd",
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted": "2nd",
     "inquiryParentName": "Md Sadiq Razvi",
     "inquiryPreviousSchool": "The Oxford",
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate" : "0512/2023"
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
   }
 }
 ```
 ***
-### Mock Request for Updating Inquiry Student Details (Based on query parameter)
+### Mock Request for Updating Inquiry Student Details (Based on ID)
 ```
 # API : 
 ```
 ```
 {
   "inquiryStudent": {
-    "inquiryStudentName": "Md Ibrahim Razvi",
-    "inquiryStudentAge": "7",
-    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryStudentName": "MD Ibrahim Razvi",
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted": "2nd",
     "inquiryParentName": "Md Sadiq Razvi",
     "inquiryPreviousSchool": "The Oxford",
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate" : "0512/2023"
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
   }
 }
 ```
@@ -63,15 +91,61 @@
 {
   "inquiryStudent": {
     "inquiryStudentId": "0001",
-    "inquiryStudentName": "Md Ibrahim Razvi",
-    "inquiryStudentAge": "7",
-    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryStudentName": "MD Ibrahim Razvi",
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted": "2nd",
     "inquiryParentName": "Md Sadiq Razvi",
     "inquiryPreviousSchool": "The Oxford",
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate" : "0512/2023"
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
+  }
+}
+```
+***
+### To get Inquiry Student Detail based on ID.
+```
+{
+  "inquiryStudent": {
+    "inquiryStudentId": "0003"
+  }
+}
+```
+**Expected output for search Inquiry Student Details based on given parameter.**
+```
+{
+  "inquiryStudent": {
+    "inquiryStudentId": "0001",
+    "inquiryStudentName": "MD Ibrahim Razvi",
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted": "2nd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
   }
 }
 ```
@@ -92,15 +166,25 @@
 {
   "inquiryStudent": {
     "inquiryStudentId": "0001",
-    "inquiryStudentName": "Md Ibrahim Razvi",
-    "inquiryStudentAge": "7",
-    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryStudentName": "MD Ibrahim Razvi",
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted": "2nd",
     "inquiryParentName": "Md Sadiq Razvi",
     "inquiryPreviousSchool": "The Oxford",
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate" : "0512/2023"
+    "inquiryDate": "0512/2023",
+    "inquiryFollowUpCallLogs": {
+      "inquiryCallLogId": "0001",
+      "followUpDate": "21/12/2023",
+      "followUpUser": "Kiran",
+      "followUpNote": "Not yet",
+      "followUpMessage": "Will to take admission",
+      "followUpNextDate": "01/12/2023",
+      "followUpStatus": "In progress",
+      "followedUpCount": "01"
+    }
   }
 }
 ```
@@ -118,7 +202,7 @@
 ```
 **Expected output for Delete Inquiry Student Details based on given parameter / ID.**
 ```
-200 Successful 
+200K Successful 
 ```
 ***
 ### Expected output for get list of Inquiry Student Details.
@@ -133,13 +217,23 @@
         "inquiryStudentId": "0001",
         "inquiryStudentName": "Ibrahim",
         "inquiryStudentAge": "6",
-        "inquiryClassToBeAdmitted" : "2nd",
+        "inquiryClassToBeAdmitted": "2nd",
         "inquiryParentName": "Ibrahim",
         "inquiryPreviousSchool": "ABC",
         "inquiryPhoneNumber": "8457125689",
         "inquiryWhatsappNumber": "7548526525",
         "inquiryEmailAddress": "ibrahim@gmail.com",
-	"inquiryDate" : "0512/2023"
+        "inquiryDate": "05/12/2023",
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0001",
+          "followUpDate": "21/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Not yet",
+          "followUpMessage": "Will to take admission",
+          "followUpNextDate": "01/12/2023",
+          "followUpStatus": "In progress",
+          "followedUpCount": "01"
+        }
       }
     },
     {
@@ -147,13 +241,23 @@
         "inquiryStudentId": "0002",
         "inquiryStudentName": "Kiran",
         "inquiryStudentAge": "4",
-        "inquiryClassToBeAdmitted" : "1st",
+        "inquiryClassToBeAdmitted": "1st",
         "inquiryParentName": "Kavitah Ma'am",
         "inquiryPreviousSchool": "ABS",
         "inquiryPhoneNumber": "7554488555",
         "inquiryWhatsappNumber": "7554488555",
         "inquiryEmailAddress": "kiran@gmail.com",
-	"inquiryDate" : "0512/2023"
+        "inquiryDate": "05/12/2023",
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0001",
+          "followUpDate": "21/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Not yet",
+          "followUpMessage": "Will to take admission",
+          "followUpNextDate": "01/12/2023",
+          "followUpStatus": "In progress",
+          "followedUpCount": "01"
+        }
       }
     },
     {
@@ -161,13 +265,23 @@
         "inquiryStudentId": "0003",
         "inquiryStudentName": "Rahul",
         "inquiryStudentAge": "8",
-        "inquiryClassToBeAdmitted" : "4th",
+        "inquiryClassToBeAdmitted": "4th",
         "inquiryParentName": "Ramesh",
         "inquiryPreviousSchool": "Sri vidyanicaten",
         "inquiryPhoneNumber": "8754962475",
         "inquiryWhatsappNumber": "8754962475",
         "inquiryEmailAddress": "rahul@gmail.com",
-	"inquiryDate" : "0512/2023"
+        "inquiryDate": "05/12/2023",
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0001",
+          "followUpDate": "21/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Not yet",
+          "followUpMessage": "Will to take admission",
+          "followUpNextDate": "01/12/2023",
+          "followUpStatus": "In progress",
+          "followedUpCount": "01"
+        }
       }
     }
   ]
@@ -216,7 +330,7 @@
 }
 ```
 ***
-### Follow Up History
+### -> Follow Up History
 ### Mock Request to get list of Follow Up History for each Student based on Pending Follow-up.
 ```
 # API : 
@@ -228,8 +342,6 @@
   }
 }
 ```
-Mock Request
-
 **Expected output for Inquiry Student Details based on Pending Follow-up**
 ```
 {
@@ -243,7 +355,7 @@ Mock Request
     "inquiryPhoneNumber": "7411820114",
     "inquiryWhatsappNumber": "7411820114",
     "inquiryEmailAddress": "ibrahim@gmail.com",
-    "inquiryDate": "0512/2023",
+    "inquiryDate": "05/12/2023",
     "listOfInquiryFollowUpCallLogs": [
       {
         "inquiryFollowUpCallLogs": {
@@ -286,36 +398,11 @@ Mock Request
 }
 ```
 ***
-### To get Inquiry Student Detail based on ID.
-```
-{
-  "inquiryStudent": {
-    "inquiryStudentId": "0003"
-  }
-}
-```
-**Expected output for search Inquiry Student Details based on given parameter.**
-```
-{
-  "inquiryStudent": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
-    "inquiryStudentId": "0001",
-    "inquiryStudentName": "Md Ibrahim Razvi",
-    "inquiryStudentAge": "7",
-    "inquiryClassToBeAdmitted" : "3rd",
-    "inquiryParentName": "Md Sadiq Razvi",
-    "inquiryPreviousSchool": "The Oxford",
-    "inquiryPhoneNumber": "7411820114",
-    "inquiryWhatsappNumber": "7411820114",
-    "inquiryEmailAddress": "ibrahim@gmail.com"
-  }
-}
-```
-***
-### School Recieved Call Logs History.
-```
+### -> School Recieved Call Logs History.
 ### Mock Request to Add Call Logs History.
 ```
 # API : 
+```
 ```
 {
   "inquiryCallLogs": {
@@ -348,6 +435,7 @@ Mock Request
 ### Mock Request to update Call Logs History.
 ```
 # API : 
+```
 ```
 {
   "inquiryCallLogs": {
@@ -390,6 +478,6 @@ Mock Request
 ```
 **Expected output for for Delete Call Logs History based on given parameter / ID.**
 ```
-200 Successful 
+200K Successful 
 ```
 ***
