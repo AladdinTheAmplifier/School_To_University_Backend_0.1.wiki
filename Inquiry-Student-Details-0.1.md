@@ -21,7 +21,7 @@
   }
 }
 ```
-Expected output for adding Inquiry Student Details
+**Expected output for adding Inquiry Student Details**
 ```
 {
   "inquiryStudent": {
@@ -58,7 +58,7 @@ Expected output for adding Inquiry Student Details
   }
 }
 ```
-Expected output for Updating Inquiry Student Details
+**Expected output for Updating Inquiry Student Details**
 ```
 {
   "inquiryStudent": {
@@ -87,7 +87,7 @@ Expected output for Updating Inquiry Student Details
   }
 }
 ```
-Expected output for search Inquiry Student Details based on given parameter.
+**Expected output for search Inquiry Student Details based on given parameter.**
 ```
 {
   "inquiryStudent": {
@@ -116,7 +116,7 @@ Expected output for search Inquiry Student Details based on given parameter.
   }
 }
 ```
-Expected output for Delete Inquiry Student Details based on given parameter / ID.
+**Expected output for Delete Inquiry Student Details based on given parameter / ID.**
 ```
 200 Successful 
 ```
@@ -221,7 +221,7 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
 ```
 # API : 
 ```
-Expected output for Inquiry Student Details based on Pending Follow-up
+**Expected output for Inquiry Student Details based on Pending Follow-up**
 ```
 {
   "listOfinquiryStudent": [
@@ -267,7 +267,7 @@ Expected output for Inquiry Student Details based on Pending Follow-up
   }
 }
 ```
-Expected output for search Inquiry Student Details based on given parameter.
+**Expected output for search Inquiry Student Details based on given parameter.**
 ```
 {
   "inquiryStudent": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
