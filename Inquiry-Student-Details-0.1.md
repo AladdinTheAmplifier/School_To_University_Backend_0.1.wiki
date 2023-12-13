@@ -217,45 +217,72 @@
 ```
 ***
 ### Follow Up History
-### Tor get list of Inquiry Student Details based on Pending Follow-up
+### Mock Request to get list of Follow Up History for each Student based on Pending Follow-up.
 ```
 # API : 
 ```
+```
+{
+  "inquiryStudent": {
+    "inquiryStudentId": "0001"
+  }
+}
+```
+Mock Request
+
 **Expected output for Inquiry Student Details based on Pending Follow-up**
 ```
 {
-  "listOfinquiryStudent": [
-    {
-      "inquiryStudent": {
-        "inquiryStudentId": "0001",
-        "inquiryStudentName": "Ibrahim",
-        "inquiryParentName": "Sadiq",
-        "inquiryClassToBeAdmitted" : "2nd",
-        "inquiryPhoneNumber": "Ibrahim",
-        "Status": "Pending Follow-up"
+  "inquiryStudent": {
+    "inquiryStudentId": "0001",
+    "inquiryStudentName": "Md Ibrahim Razvi",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted": "3rd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate": "0512/2023",
+    "listOfInquiryFollowUpCallLogs": [
+      {
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0001",
+          "followUpDate": "21/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Not yet",
+          "followUpMessage": "Will to take admission",
+          "followUpNextDate": "01/12/2023",
+          "followUpStatus": "In progress",
+          "followedUpCount": "01"
+        }
+      },
+      {
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0002",
+          "followUpDate": "03/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Not yet",
+          "followUpMessage": "We will come to school",
+          "followUpNextDate": "08/12/2023",
+          "followUpStatus": "In progress",
+          "followedUpCount": "02"
+        }
+      },
+      {
+        "inquiryFollowUpCallLogs": {
+          "inquiryCallLogId": "0003",
+          "followUpDate": "08/12/2023",
+          "followUpUser": "Kiran",
+          "followUpNote": "Done",
+          "followUpMessage": "Will to take admission",
+          "followUpNextDate": "08/12/2023",
+          "followUpStatus": "Completed",
+          "followedUpCount": "03"
+        }
       }
-    },
-    {
-      "inquiryStudent": {
-        "inquiryStudentId": "0002",
-        "inquiryStudentName": "Kiran",
-        "inquiryParentName": "Kavitah Ma'am",
-        "inquiryClassToBeAdmitted" : "1st",
-        "inquiryPhoneNumber": "7554488555",
-        "Status": "Pending Follow-up"
-      }
-    },
-    {
-      "inquiryStudent": {
-        "inquiryStudentId": "0003",
-        "inquiryStudentName": "Rahul",
-        "inquiryParentName": "Ramesh",
-        "inquiryClassToBeAdmitted" : "4th",
-        "inquiryPhoneNumber": "8754962475",
-        "Status": "Pending Follow-up"
-      }
-    }
-  ]
+    ]
+  }
 }
 ```
 ***
@@ -282,3 +309,87 @@
     "inquiryEmailAddress": "ibrahim@gmail.com"
   }
 }
+```
+***
+### School Recieved Call Logs History.
+```
+### Mock Request to Add Call Logs History.
+```
+# API : 
+```
+{
+  "inquiryCallLogs": {
+    "inquiryCallerName": "Ibrahim",
+    "inquiryContactNo": "8457125965",
+    "inquiryCallerPurpose": "Any updates on school",
+    "inquiryConcernedPerson": "Md Sadiq Razvi",
+    "inquiryCallDateAndTime": "21/12/2023 08:53 AM",
+    "inquiryCallerMessage": "Hellow S2U",
+    "inquiryCallerStatus": "In progress"
+  }
+}
+```
+**Expected output for o Add Call Logs History.**
+```
+{
+  "inquiryCallLogs": {
+    "inquiryCallLogId": 01,
+    "inquiryCallerName": "Ibrahim",
+    "inquiryContactNo": "8457125965",
+    "inquiryCallerPurpose": "Any updates on school",
+    "inquiryConcernedPerson": "Md Sadiq Razvi",
+    "inquiryCallDateAndTime": "21/12/2023 08:53 AM",
+    "inquiryCallerMessage": "Hellow S2U",
+    "inquiryCallerStatus": "In progress"
+  }
+}
+```
+***
+### Mock Request to update Call Logs History.
+```
+# API : 
+```
+{
+  "inquiryCallLogs": {
+    "inquiryCallerName": "Ibrahim",
+    "inquiryContactNo": "8457125965",
+    "inquiryCallerPurpose": "Any updates on school",
+    "inquiryConcernedPerson": "Md Sadiq Razvi",
+    "inquiryCallDateAndTime": "21/12/2023 08:53 AM",
+    "inquiryCallerMessage": "Hellow S2U",
+    "inquiryCallerStatus": "In progress"
+  }
+}
+```
+**Expected output for o update Call Logs History.**
+```
+{
+  "inquiryCallLogs": {
+    "inquiryCallLogId": 01,
+    "inquiryCallerName": "Ibrahim",
+    "inquiryContactNo": "8457125965",
+    "inquiryCallerPurpose": "Any updates on school",
+    "inquiryConcernedPerson": "Md Sadiq Razvi",
+    "inquiryCallDateAndTime": "21/12/2023 08:53 AM",
+    "inquiryCallerMessage": "Hellow S2U",
+    "inquiryCallerStatus": "In progress"
+  }
+}
+```
+***
+### Mock Request for Delete Call Logs History based on given parameter / ID.
+```
+# API : 
+```
+```
+{
+  "inquiryCallLogs": {
+    "inquiryCallLogId": "0001"
+  }
+}
+```
+**Expected output for for Delete Call Logs History based on given parameter / ID.**
+```
+200 Successful 
+```
+***
