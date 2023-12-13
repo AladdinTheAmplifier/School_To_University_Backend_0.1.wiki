@@ -9,14 +9,15 @@
 ```
 {
   "inquiryStudent": {
-    "studentName": "Ibrahim",``
-    "studentAge": "6",
-    "classToBeAdmitted" : "2nd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Ibrahim",``
+    "inquiryStudentAge": "6",
+    "inquiryClassToBeAdmitted" : "2nd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate" : "0512/2023"
   }
 }
 ```
@@ -25,14 +26,15 @@ Expected output for adding Inquiry Student Details
 {
   "inquiryStudent": {
     "inquiryStudentId": "0001",
-    "studentName": "Ibrahim",
-    "studentAge": "7",
-    "classToBeAdmitted" : "2nd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Ibrahim",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted" : "2nd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate" : "0512/2023"
   }
 }
 ```
@@ -44,14 +46,15 @@ Expected output for adding Inquiry Student Details
 ```
 {
   "inquiryStudent": {
-    "studentName": "Md Ibrahim Razvi",
-    "studentAge": "7",
-    "classToBeAdmitted" : "3rd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Md Ibrahim Razvi",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate" : "0512/2023"
   }
 }
 ```
@@ -60,14 +63,15 @@ Expected output for Updating Inquiry Student Details
 {
   "inquiryStudent": {
     "inquiryStudentId": "0001",
-    "studentName": "Md Ibrahim Razvi",
-    "studentAge": "7",
-    "classToBeAdmitted" : "3rd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Md Ibrahim Razvi",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate" : "0512/2023"
   }
 }
 ```
@@ -79,7 +83,7 @@ Expected output for Updating Inquiry Student Details
 ```
 {
   "inquiryStudent": {
-    "phoneNumber": "7411820114"
+    "inquiryPhoneNumber": "7411820114"
   }
 }
 ```
@@ -88,14 +92,15 @@ Expected output for search Inquiry Student Details based on given parameter.
 {
   "inquiryStudent": {
     "inquiryStudentId": "0001",
-    "studentName": "Md Ibrahim Razvi",
-    "studentAge": "7",
-    "classToBeAdmitted" : "3rd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Md Ibrahim Razvi",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com",
+    "inquiryDate" : "0512/2023"
   }
 }
 ```
@@ -126,40 +131,43 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
     {
       "inquiryStudent": {
         "inquiryStudentId": "0001",
-        "studentName": "Ibrahim",
-        "studentAge": "6",
-        "classToBeAdmitted" : "2nd",
-        "parentName": "Ibrahim",
-        "previousSchool": "Ibrahim",
-        "phoneNumber": "Ibrahim",
-        "whatsappNumber": "Ibrahim",
-        "emailAddress": "Ibrahim"
+        "inquiryStudentName": "Ibrahim",
+        "inquiryStudentAge": "6",
+        "inquiryClassToBeAdmitted" : "2nd",
+        "inquiryParentName": "Ibrahim",
+        "inquiryPreviousSchool": "ABC",
+        "inquiryPhoneNumber": "8457125689",
+        "inquiryWhatsappNumber": "7548526525",
+        "inquiryEmailAddress": "ibrahim@gmail.com",
+	"inquiryDate" : "0512/2023"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0002",
-        "studentName": "Kiran",
-        "studentAge": "4",
-        "classToBeAdmitted" : "1st",
-        "parentName": "Kavitah Ma'am",
-        "previousSchool": "ABS",
-        "phoneNumber": "7554488555",
-        "whatsappNumber": "7554488555",
-        "emailAddress": "kiran@gmail.com"
+        "inquiryStudentName": "Kiran",
+        "inquiryStudentAge": "4",
+        "inquiryClassToBeAdmitted" : "1st",
+        "inquiryParentName": "Kavitah Ma'am",
+        "inquiryPreviousSchool": "ABS",
+        "inquiryPhoneNumber": "7554488555",
+        "inquiryWhatsappNumber": "7554488555",
+        "inquiryEmailAddress": "kiran@gmail.com",
+	"inquiryDate" : "0512/2023"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0003",
-        "studentName": "Rahul",
-        "studentAge": "8",
-        "classToBeAdmitted" : "4th",
-        "parentName": "Ramesh",
-        "previousSchool": "Sri vidyanicaten",
-        "phoneNumber": "8754962475",
-        "whatsappNumber": "8754962475",
-        "emailAddress": "rahul@gmail.com"
+        "inquiryStudentName": "Rahul",
+        "inquiryStudentAge": "8",
+        "inquiryClassToBeAdmitted" : "4th",
+        "inquiryParentName": "Ramesh",
+        "inquiryPreviousSchool": "Sri vidyanicaten",
+        "inquiryPhoneNumber": "8754962475",
+        "inquiryWhatsappNumber": "8754962475",
+        "inquiryEmailAddress": "rahul@gmail.com",
+	"inquiryDate" : "0512/2023"
       }
     }
   ]
@@ -177,30 +185,30 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
     {
       "inquiryStudent": {
         "inquiryStudentId": "0001",
-        "studentName": "Ibrahim",
-        "parentName": "Sadiq",
-        "classToBeAdmitted" : "2nd",
-        "phoneNumber": "Ibrahim",
+        "inquiryStudentName": "Ibrahim",
+        "inquiryParentName": "Sadiq",
+        "inquiryClassToBeAdmitted" : "2nd",
+        "inquiryPhoneNumber": "Ibrahim",
         "Status": "Pending Follow-up"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0002",
-        "studentName": "Kiran",
-        "parentName": "Kavitah Ma'am",
-        "classToBeAdmitted" : "1st",
-        "phoneNumber": "7554488555",
+        "inquiryStudentName": "Kiran",
+        "inquiryParentName": "Kavitah Ma'am",
+        "inquiryClassToBeAdmitted" : "1st",
+        "inquiryPhoneNumber": "7554488555",
         "Status": "Admission Taken / Completed"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0003",
-        "studentName": "Rahul",
-        "parentName": "Ramesh",
-        "classToBeAdmitted" : "4th",
-        "phoneNumber": "8754962475",
+        "inquiryStudentName": "Rahul",
+        "inquiryParentName": "Ramesh",
+        "inquiryClassToBeAdmitted" : "4th",
+        "inquiryPhoneNumber": "8754962475",
         "Status": "In progress"
       }
     }
@@ -220,30 +228,30 @@ Expected output for Inquiry Student Details based on Pending Follow-up
     {
       "inquiryStudent": {
         "inquiryStudentId": "0001",
-        "studentName": "Ibrahim",
-        "parentName": "Sadiq",
-        "classToBeAdmitted" : "2nd",
-        "phoneNumber": "Ibrahim",
+        "inquiryStudentName": "Ibrahim",
+        "inquiryParentName": "Sadiq",
+        "inquiryClassToBeAdmitted" : "2nd",
+        "inquiryPhoneNumber": "Ibrahim",
         "Status": "Pending Follow-up"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0002",
-        "studentName": "Kiran",
-        "parentName": "Kavitah Ma'am",
-        "classToBeAdmitted" : "1st",
-        "phoneNumber": "7554488555",
+        "inquiryStudentName": "Kiran",
+        "inquiryParentName": "Kavitah Ma'am",
+        "inquiryClassToBeAdmitted" : "1st",
+        "inquiryPhoneNumber": "7554488555",
         "Status": "Pending Follow-up"
       }
     },
     {
       "inquiryStudent": {
         "inquiryStudentId": "0003",
-        "studentName": "Rahul",
-        "parentName": "Ramesh",
-        "classToBeAdmitted" : "4th",
-        "phoneNumber": "8754962475",
+        "inquiryStudentName": "Rahul",
+        "inquiryParentName": "Ramesh",
+        "inquiryClassToBeAdmitted" : "4th",
+        "inquiryPhoneNumber": "8754962475",
         "Status": "Pending Follow-up"
       }
     }
@@ -264,13 +272,13 @@ Expected output for search Inquiry Student Details based on given parameter.
 {
   "inquiryStudent": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
     "inquiryStudentId": "0001",
-    "studentName": "Md Ibrahim Razvi",
-    "studentAge": "7",
-    "classToBeAdmitted" : "3rd",
-    "parentName": "Md Sadiq Razvi",
-    "previousSchool": "The Oxford",
-    "phoneNumber": "7411820114",
-    "whatsappNumber": "7411820114",
-    "emailAddress": "ibrahim@gmail.com"
+    "inquiryStudentName": "Md Ibrahim Razvi",
+    "inquiryStudentAge": "7",
+    "inquiryClassToBeAdmitted" : "3rd",
+    "inquiryParentName": "Md Sadiq Razvi",
+    "inquiryPreviousSchool": "The Oxford",
+    "inquiryPhoneNumber": "7411820114",
+    "inquiryWhatsappNumber": "7411820114",
+    "inquiryEmailAddress": "ibrahim@gmail.com"
   }
 }
