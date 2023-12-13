@@ -8,7 +8,7 @@
 
 ```
 {
-  "inquiryStudentDetails": {
+  "inquiryStudent": {
     "studentName": "Ibrahim",``
     "studentAge": "6",
     "classToBeAdmitted" : "2nd",
@@ -23,8 +23,8 @@
 Expected output for adding Inquiry Student Details
 ```
 {
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0001",
+  "inquiryStudent": {
+    "inquiryStudentId": "0001",
     "studentName": "Ibrahim",
     "studentAge": "7",
     "classToBeAdmitted" : "2nd",
@@ -43,7 +43,7 @@ Expected output for adding Inquiry Student Details
 ```
 ```
 {
-  "inquiryStudentDetails": {
+  "inquiryStudent": {
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "7",
     "classToBeAdmitted" : "3rd",
@@ -58,8 +58,8 @@ Expected output for adding Inquiry Student Details
 Expected output for Updating Inquiry Student Details
 ```
 {
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0001",
+  "inquiryStudent": {
+    "inquiryStudentId": "0001",
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "7",
     "classToBeAdmitted" : "3rd",
@@ -78,7 +78,7 @@ Expected output for Updating Inquiry Student Details
 ```
 ```
 {
-  "inquiryStudentDetails": {
+  "inquiryStudent": {
     "phoneNumber": "7411820114"
   }
 }
@@ -86,8 +86,8 @@ Expected output for Updating Inquiry Student Details
 Expected output for search Inquiry Student Details based on given parameter.
 ```
 {
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0001",
+  "inquiryStudent": {
+    "inquiryStudentId": "0001",
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "7",
     "classToBeAdmitted" : "3rd",
@@ -106,8 +106,8 @@ Expected output for search Inquiry Student Details based on given parameter.
 ```
 ```
 {
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0001"
+  "inquiryStudent": {
+    "inquiryStudentId": "0001"
   }
 }
 ```
@@ -122,10 +122,10 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
 ```
 ```
 {
-  "listOfinquiryStudentDetails": [
+  "listOfinquiryStudent": [
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0001",
+      "inquiryStudent": {
+        "inquiryStudentId": "0001",
         "studentName": "Ibrahim",
         "studentAge": "6",
         "classToBeAdmitted" : "2nd",
@@ -137,8 +137,8 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0002",
+      "inquiryStudent": {
+        "inquiryStudentId": "0002",
         "studentName": "Kiran",
         "studentAge": "4",
         "classToBeAdmitted" : "1st",
@@ -150,8 +150,8 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0003",
+      "inquiryStudent": {
+        "inquiryStudentId": "0003",
         "studentName": "Rahul",
         "studentAge": "8",
         "classToBeAdmitted" : "4th",
@@ -173,10 +173,10 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
 ```
 ```
 {
-  "listOfinquiryStudentDetails": [
+  "listOfinquiryStudent": [
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0001",
+      "inquiryStudent": {
+        "inquiryStudentId": "0001",
         "studentName": "Ibrahim",
         "parentName": "Sadiq",
         "classToBeAdmitted" : "2nd",
@@ -185,8 +185,8 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0002",
+      "inquiryStudent": {
+        "inquiryStudentId": "0002",
         "studentName": "Kiran",
         "parentName": "Kavitah Ma'am",
         "classToBeAdmitted" : "1st",
@@ -195,8 +195,8 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0003",
+      "inquiryStudent": {
+        "inquiryStudentId": "0003",
         "studentName": "Rahul",
         "parentName": "Ramesh",
         "classToBeAdmitted" : "4th",
@@ -216,10 +216,10 @@ Expected output for Delete Inquiry Student Details based on given parameter / ID
 Expected output for Inquiry Student Details based on Pending Follow-up
 ```
 {
-  "listOfinquiryStudentDetails": [
+  "listOfinquiryStudent": [
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0001",
+      "inquiryStudent": {
+        "inquiryStudentId": "0001",
         "studentName": "Ibrahim",
         "parentName": "Sadiq",
         "classToBeAdmitted" : "2nd",
@@ -228,8 +228,8 @@ Expected output for Inquiry Student Details based on Pending Follow-up
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0002",
+      "inquiryStudent": {
+        "inquiryStudentId": "0002",
         "studentName": "Kiran",
         "parentName": "Kavitah Ma'am",
         "classToBeAdmitted" : "1st",
@@ -238,8 +238,8 @@ Expected output for Inquiry Student Details based on Pending Follow-up
       }
     },
     {
-      "inquiryStudentDetails": {
-        "inquiryStudentDetailsId": "0003",
+      "inquiryStudent": {
+        "inquiryStudentId": "0003",
         "studentName": "Rahul",
         "parentName": "Ramesh",
         "classToBeAdmitted" : "4th",
@@ -254,16 +254,16 @@ Expected output for Inquiry Student Details based on Pending Follow-up
 ### To get Inquiry Student Detail based on ID.
 ```
 {
-  "inquiryStudentDetails": {
-    "inquiryStudentDetailsId": "0003"
+  "inquiryStudent": {
+    "inquiryStudentId": "0003"
   }
 }
 ```
 Expected output for search Inquiry Student Details based on given parameter.
 ```
 {
-  "inquiryStudentDetails": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
-    "inquiryStudentDetailsId": "0001",
+  "inquiryStudent": {https://github.com/AladdinTheAmplifier/School_To_University_Backend_0.1/wiki/_new
+    "inquiryStudentId": "0001",
     "studentName": "Md Ibrahim Razvi",
     "studentAge": "7",
     "classToBeAdmitted" : "3rd",
